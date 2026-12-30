@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Hunain Humail</h1>
-<h3 align="center">Senior Product Engineer | Cross-Platform &amp; Open Finance | Fullstack &amp; Agentic AI | GenAI</h3>
+<h3 align="center">Senior Product Engineer | Mobile &amp; Web | React Native · React · AI</h3>
 
 <p align="center">
   <a href="mailto:raohunain@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-111827?style=for-the-badge&amp;logo=maildotru&amp;logoColor=5EEAD4" /></a>
@@ -16,11 +16,10 @@
 
 ### 🧑‍💻 About Me
 
-- 📍 I'm a **Senior Engineer at RAKBANK** in **Dubai, UAE**.
-- 🏦 I'm the sole frontend lead for **Open Finance (Nebras)**, building retail and business banking experiences with **React Native and React.js**.
-- 🚀 I've shipped **30+ web and mobile apps** over **~9 years**.
-- 📱 I have **5+ years in mobile development**, from native iOS and Android to hybrid apps with Ionic, Capacitor and React.
-- 🤖 I build **AI agents** that help plan features, write code and review changes.
+- 🚀 In **7 years** of building mobile and web products, I've shipped **30+ apps** across fitness, fintech, healthcare, cybersecurity, IoT and productivity.
+- 📱 I build cross-platform apps with **React Native**, write native iOS and Android code, and develop full-stack web apps with **React and Node.js**.
+- 🤖 I build **AI agents** that plan features, write code and review changes.
+- 📍 Based in **Dubai, UAE**, I'm currently a **Senior Engineer at RAKBANK** working on the banking app's frontend.
 
 ---
 
@@ -88,8 +87,11 @@ A selection of client and professional projects I've worked on.
 
 ### 🎖️ Career Highlights
 
-- Worked on integrating **crypto and stablecoins** into RAKBANK's banking app with **Bitpanda**.
-- Built in-app card provisioning for **Apple Wallet and Google Wallet**, including the native Apple Wallet extension.
+- At **Disrupt.com / PureSquare**, I was promoted to Lead Software Engineer, led delivery of a cross-platform VPN SDK and white-label apps, and mentored junior engineers.
+- Led development of **telehealth and payment apps** for iOS and Android at **Cubix**.
+- Progressed from intern to acting React web lead at **Code Avenue**.
+- Built **Coachendo**, an AI career-coaching app for mobile and web, and **Boon & Bliss**, a crowdfunding platform for group gifts.
+- Led development of the **OmanOil** app for fuel-card top-ups, NFC payments and rewards.
 - Earned **Top Rated** status on **Upwork** with **100% Job Success across 30 jobs**.
 - Won a **Google Hackathon** in 2020 and spoke at **GDG DevFest Sindh** in 2023.
 
@@ -97,11 +99,11 @@ A selection of client and professional projects I've worked on.
 
 ### 🧭 How I Build
 
-I start by mapping the user journey. I share code across platforms where it fits, use native APIs where the device matters, and automate tests for critical flows like account opening.
+I map out what users need to do, then decide which code to share across mobile and web and where to use native APIs. I automate tests for key workflows and build in human review before AI agents deploy changes.
 
 ---
 
 <p align="center">
-  <strong>Working on mobile, open finance or AI products? Let's connect.</strong><br />
+  <strong>Working on mobile, web or AI products? Let's connect.</strong><br />
   <a href="https://www.linkedin.com/in/hunain-humail">LinkedIn</a> · <a href="mailto:raohunain@hotmail.com">Email</a> · <a href="https://hunainhumail.com">hunainhumail.com</a>
 </p>
