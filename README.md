@@ -62,10 +62,10 @@
 
 ---
 
-### 🚀 My Products
+### 🚀 What I'm Building
 
-- [**Skrypters**](https://skrypters.hunainhumail.com) — A white-label AI platform for the software development lifecycle. Clients describe features in plain language and approve each stage as agents plan, code, test and deploy.
-- [**Reel Studio**](https://reel-studio-roan.vercel.app) — An AI-native reel editor that runs in the browser, with on-device Whisper transcription and an LLM that plans edits.
+- I'm currently building **Skrypters**, a white-label AI platform for the software development lifecycle. Clients describe features in plain language and approve each stage as agents plan, code, test and deploy.
+- I'm currently building **Reel Studio**, an AI-native reel editor that runs in the browser, with on-device Whisper transcription and an LLM that plans edits.
 
 ---
 
