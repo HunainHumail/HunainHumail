@@ -64,8 +64,7 @@
 
 ### 🚀 What I'm Building
 
-- I'm currently building **Skrypters**, a white-label AI platform for the software development lifecycle. Clients describe features in plain language and approve each stage as agents plan, code, test and deploy.
-- I'm currently building **Reel Studio**, an AI-native reel editor that runs in the browser, with on-device Whisper transcription and an LLM that plans edits.
+I'm currently working on some exciting AI products of my own. More coming soon.
 
 ---
 
